@@ -1,0 +1,10 @@
+# MATLAB editor backups
+*.asv
+*.m~
+*.autosave
+
+# Windows Explorer thumbnail cache
+Thumbs.db
+
+# Original course submission retained locally
+/docs/SAE_II_Lab_*.pdf
