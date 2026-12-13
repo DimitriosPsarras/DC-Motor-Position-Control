@@ -4,6 +4,18 @@ I modeled and controlled the position of a physical DC motor in a four-part Auto
 
 [Read the lab report (PDF, in Greek)](docs/report.pdf)
 
+## Measured result on the test bench
+
+I ran the same pole-placement controller with and without the magnetic brake. The unbraked response approached the **9 V position reference** with little visible steady-state error. With the brake engaged, the measured trace showed overshoot.
+
+| Without magnetic brake | With magnetic brake |
+| --- | --- |
+| ![Measured DC motor position and reference without the magnetic brake](docs/position-step-without-brake.jpg) | ![Measured DC motor position and reference with the magnetic brake](docs/position-step-with-brake.jpg) |
+
+*Original hardware traces from Figures 1 and 3 of the [lab report](docs/report.pdf). The vertical axis is the position-sensor voltage.*
+
+[View the controller in MATLAB](src/LAB2.m)
+
 ## Experiments
 
 | Lab | What I implemented | What the measurements show |
