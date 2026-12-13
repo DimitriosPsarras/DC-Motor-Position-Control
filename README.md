@@ -27,6 +27,16 @@ I ran the same pole-placement controller with and without the magnetic brake. Th
 
 The plots come from hardware runs. In Lab 2, the sinusoidal references shown in the report were overlaid after acquisition on responses recorded with a constant reference. The report also distinguishes the theoretical pole choices from the active settings in the archived scripts. Its calibration section derives values from the recorded readings. The archived scripts retain their configured values of 4.8793 V for the Arduino reference and 5.3367 V for the 7805 regulator.
 
+## Observer validation on the test bench
+
+In Lab 4, I used position feedback in a Luenberger observer and fed the estimated states back to the controller. In the closed-loop trial below, the estimated position follows the measured position during the step. The tachogenerator provided an independent velocity measurement for comparison in the report.
+
+![Measured and observer-estimated motor position in the closed-loop test bench trial](docs/observer-measured-vs-estimated-position.jpg)
+
+*Original hardware trace from Figure 13 (right) of the [lab report](docs/report.pdf#page=14).*
+
+[View the observer and output-feedback experiment in MATLAB](src/LAB4.m)
+
 ## Hardware and software
 
 - **Hardware** · DC motor test bench with a gearbox, position potentiometer, tachogenerator, magnetic brake, power amplifier, and Arduino Uno.
